@@ -1,0 +1,23 @@
+# Dependencias y artefactos de compilacion
+backend-java/target/
+frontend-web/node_modules/
+frontend-web/dist/
+frontend-web/.vite/
+
+# Excluir scripts SQL (la base de datos ya reside en Supabase)
+*.sql
+
+# Hooks temporales de herramientas de migracion IDE
+.github/modernize/
+
+# Variables de entorno y logs
+.env
+.env.local
+*.log
+
+# Archivos de IDE y sistema operativo
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
